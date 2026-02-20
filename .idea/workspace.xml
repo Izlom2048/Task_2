@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fdb5652f-03df-444e-a379-bc5b300369eb" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/api_task/tests/user/test_create_user.py" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="39Uoz7ERK18cssa2X0PR0ipkiHC" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python tests.Python tests for api_task.tests.orders.test_create_orders.TestCreateOrders.executor": "Run",
+    "Python tests.Python tests for api_task.tests.orders.test_create_orders.TestCreateOrders.test_create_order_auth_user.executor": "Run",
+    "Python tests.Python tests for api_task.tests.orders.test_create_orders.TestCreateOrders.test_create_order_with_ingredients_incorrect_hash.executor": "Run",
+    "Python tests.Python tests for api_task.tests.orders.test_create_orders.TestCreateOrders.test_create_order_without_ingredients.executor": "Run",
+    "Python tests.Python tests for api_task.tests.orders.test_create_orders.TestCreateOrders.test_create_orders.executor": "Run",
+    "Python tests.Python tests for api_task.tests.orders.test_create_orders.TestCreateOrders.test_create_orders_with_ingredients_and_without_auth.executor": "Run",
+    "Python tests.Python tests for api_task.tests.orders.test_get_user_orders.TestGetUserOrders.test_get_order_without_auth.executor": "Run",
+    "Python tests.Python tests for api_task.tests.orders.test_get_user_orders.TestGetUserOrders.test_get_orders.executor": "Run",
+    "Python tests.Python tests for api_task.tests.user.test_auth_user.TestAuthUser.executor": "Run",
+    "Python tests.Python tests for api_task.tests.user.test_auth_user.TestAuthUser.test_auth_user.executor": "Run",
+    "Python tests.Python tests for api_task.tests.user.test_auth_user.TestAuthUser.test_invalid_credentials_user.executor": "Run",
+    "Python tests.Python tests for api_task.tests.user.test_auth_user.TestAuthUser.test_not_update_user.executor": "Run",
+    "Python tests.Python tests for api_task.tests.user.test_auth_user.TestAuthUser.test_update_user.executor": "Run",
+    "Python tests.Python tests for api_task.tests.user.test_create_user.TestCreateUser.executor": "Run",
+    "Python tests.Python tests for api_task.tests.user.test_create_user.TestCreateUser.test_create_duple_user.executor": "Run",
+    "Python tests.Python tests for api_task.tests.user.test_create_user.TestCreateUser.test_create_invalid_user.executor": "Run",
+    "Python tests.Python tests for api_task.tests.user.test_create_user.TestCreateUser.test_create_user.executor": "Run",
+    "Python tests.Python tests for api_task.tests.user.test_update_user.TestUpdateUser.executor": "Run",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "deletionFromPopupRequiresConfirmation": "false",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/Izlom/praktikum_api"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Izlom\praktikum_api\api_task\tests\user" />
+      <recent name="C:\Users\Izlom\praktikum_api\tests" />
+      <recent name="C:\Users\Izlom\praktikum_api\methods" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Izlom\praktikum_api\api_task\tests\user" />
+      <recent name="C:\Users\Izlom\praktikum_api\api_task" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python tests.Python tests for api_task.tests.orders.test_get_user_orders.TestGetUserOrders.test_get_orders">
+    <configuration name="Python tests for api_task.tests.orders.test_create_orders.TestCreateOrders" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="praktikum_api" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;api_task.tests.orders.test_create_orders.TestCreateOrders&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for api_task.tests.orders.test_create_orders.TestCreateOrders.test_create_order_auth_user" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="praktikum_api" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;api_task.tests.orders.test_create_orders.TestCreateOrders.test_create_order_auth_user&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for api_task.tests.orders.test_get_user_orders.TestGetUserOrders.test_get_order_without_auth" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="praktikum_api" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;api_task.tests.orders.test_get_user_orders.TestGetUserOrders.test_get_order_without_auth&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for api_task.tests.orders.test_get_user_orders.TestGetUserOrders.test_get_orders" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="praktikum_api" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;api_task.tests.orders.test_get_user_orders.TestGetUserOrders.test_get_orders&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for api_task.tests.user.test_create_user.TestCreateUser" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="praktikum_api" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;api_task.tests.user.test_create_user.TestCreateUser&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python tests.Python tests for api_task.tests.orders.test_get_user_orders.TestGetUserOrders.test_get_orders" />
+        <item itemvalue="Python tests.Python tests for api_task.tests.orders.test_get_user_orders.TestGetUserOrders.test_get_order_without_auth" />
+        <item itemvalue="Python tests.Python tests for api_task.tests.orders.test_create_orders.TestCreateOrders.test_create_order_auth_user" />
+        <item itemvalue="Python tests.Python tests for api_task.tests.orders.test_create_orders.TestCreateOrders" />
+        <item itemvalue="Python tests.Python tests for api_task.tests.user.test_create_user.TestCreateUser" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-4e2b1448bda8-9a97661f3031-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.27397.106" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fdb5652f-03df-444e-a379-bc5b300369eb" name="Changes" comment="" />
+      <created>1770760269097</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1770760269097</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
